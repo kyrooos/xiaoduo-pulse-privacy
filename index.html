@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>XiaoDuo Pulse — Privacy Policy</title>
+    <meta name="robots" content="index,follow" />
+    <meta
+      name="description"
+      content="Privacy policy for the XiaoDuo Pulse Chrome extension. Manual-assist only, no automatic engagement, API keys stored locally."
+    />
+    <style>
+      :root {
+        color-scheme: light;
+        --ink: #0d1b2e;
+        --muted: #55718c;
+        --bg: #f7fbff;
+        --card: #ffffff;
+        --line: #e2ecf5;
+        --accent: #1d6fe0;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      html,
+      body {
+        margin: 0;
+        padding: 0;
+      }
+      body {
+        background: var(--bg);
+        color: var(--ink);
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial,
+          "PingFang SC", "Microsoft YaHei", sans-serif;
+        line-height: 1.7;
+        -webkit-font-smoothing: antialiased;
+      }
+      .wrap {
+        max-width: 760px;
+        margin: 0 auto;
+        padding: 48px 24px 80px;
+      }
+      header {
+        display: flex;
+        align-items: baseline;
+        gap: 12px;
+        flex-wrap: wrap;
+        border-bottom: 1px solid var(--line);
+        padding-bottom: 20px;
+        margin-bottom: 8px;
+      }
+      h1 {
+        font-size: 28px;
+        font-weight: 800;
+        letter-spacing: -0.01em;
+        margin: 0;
+      }
+      .updated {
+        color: var(--muted);
+        font-size: 14px;
+        font-weight: 600;
+      }
+      .lede {
+        font-size: 17px;
+        color: #2a3f57;
+        margin: 22px 0 8px;
+      }
+      h2 {
+        font-size: 18px;
+        font-weight: 700;
+        margin: 34px 0 8px;
+      }
+      p {
+        margin: 10px 0;
+      }
+      code {
+        background: #eef4fb;
+        border: 1px solid var(--line);
+        border-radius: 6px;
+        padding: 1px 6px;
+        font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+        font-size: 0.92em;
+        color: #143a66;
+      }
+      .callout {
+        background: var(--card);
+        border: 1px solid var(--line);
+        border-left: 4px solid var(--accent);
+        border-radius: 10px;
+        padding: 14px 18px;
+        margin: 22px 0;
+        font-weight: 600;
+        color: #1a2c42;
+      }
+      footer {
+        margin-top: 48px;
+        padding-top: 18px;
+        border-top: 1px solid var(--line);
+        color: var(--muted);
+        font-size: 14px;
+      }
+      a {
+        color: var(--accent);
+      }
+    </style>
+  </head>
+  <body>
+    <main class="wrap">
+      <header>
+        <h1>XiaoDuo Pulse — Privacy Policy</h1>
+        <span class="updated">Last updated: 2026-06-29</span>
+      </header>
+
+      <p class="lede">
+        XiaoDuo Pulse is a Chrome extension that helps users discover rising posts on X and generate
+        draft replies for manual review.
+      </p>
+
+      <div class="callout">
+        XiaoDuo Pulse is a manual-assist tool. It never automatically posts, replies, likes, follows,
+        reposts, or bookmarks. Publishing is always performed by the user in X's native interface.
+      </div>
+
+      <h2>Data We Read</h2>
+      <p>
+        When enabled on X, the extension reads visible page content and public engagement signals from
+        the current X page, such as post text, view counts, likes, replies, reposts, bookmarks,
+        timestamps, and URLs. This data is used locally to estimate post velocity, rank opportunities,
+        and show the hotspot panel.
+      </p>
+
+      <h2>Data Sent to AI Providers</h2>
+      <p>XiaoDuo Pulse does not send X content anywhere automatically.</p>
+      <p>
+        When the user manually clicks "generate reply", the selected post text and minimal context are
+        sent to the AI provider configured by the user in the extension settings. The configured
+        provider may be OpenAI, xAI, DeepSeek, SiliconFlow, Alibaba Cloud, Moonshot, Zhipu, Volcengine
+        Ark, OpenRouter, or Gemini-compatible endpoints.
+      </p>
+      <p>The extension does not operate its own backend server.</p>
+
+      <h2>API Keys</h2>
+      <p>
+        User-provided API keys are stored locally in Chrome extension local storage
+        (<code>chrome.storage.local</code>) on your own device and are not synced across devices. They
+        are used only to call the AI provider selected by the user. API keys are not sold, shared, or
+        sent to the developer's servers.
+      </p>
+      <p>Users can reveal or clear their API key from the settings page.</p>
+
+      <h2>Manual Publishing Boundary</h2>
+      <p>
+        XiaoDuo Pulse does not automatically publish, like, follow, repost, bookmark, or send messages
+        on X.
+      </p>
+      <p>
+        Generated replies are drafts only. Users must review them and manually publish through X's
+        native interface.
+      </p>
+
+      <h2>Data Selling</h2>
+      <p>XiaoDuo Pulse does not sell user data.</p>
+
+      <h2>Limited Use</h2>
+      <p>
+        XiaoDuo Pulse uses X page content and AI provider responses only to provide the user-facing
+        hotspot radar and manual draft-generation features described in the extension. The data is not
+        used for advertising, creditworthiness, resale, or unrelated profiling.
+      </p>
+      <p>
+        Data sent to a user-selected AI provider is governed by that provider's terms and privacy
+        policy. XiaoDuo Pulse does not operate a developer backend that receives or stores that
+        content.
+      </p>
+      <p>
+        XiaoDuo Pulse's use and transfer of user data adheres to the Chrome Web Store User Data Policy,
+        including the Limited Use requirements.
+      </p>
+
+      <h2>Contact</h2>
+      <p>
+        For privacy questions, contact the developer at
+        <a href="mailto:kvinzhang@gmail.com">kvinzhang@gmail.com</a>.
+      </p>
+
+      <footer>XiaoDuo Pulse · Chrome extension · Privacy Policy</footer>
+    </main>
+  </body>
+</html>
